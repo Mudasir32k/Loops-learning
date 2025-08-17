@@ -1,0 +1,49 @@
+age = int(input('Enter your age:'))
+if age >13 and age <=19:
+  print('Teenager')
+elif age >= 20:
+  print("adult")
+else:
+  print('Child')
+
+names = []
+for i in range(5):
+  name = input(f'Enter your Name {i+1}: ')
+  names.append(name)
+print('\nYou Entered')
+print(', '.join(names))
+names.sort()
+print('\nSorted Names (A-Z)')
+print(', '.join(names))
+
+
+password = ''
+while password != 'python234':
+  password = input('enter password')
+print('Permission grandted')
+
+
+faffgame_running = True
+
+while game_running:
+    print("Game is running...")
+
+    user = input("Type 'quit' to stop the game: ")
+    if user == "quit":
+        game_running = False
+
+while True:
+  user = input("atype 'quit' to stop:")
+  if user == 'quit':
+    break
+
+
+for i in range(1, 101):
+    if i % 2 == 0 :
+      continue
+    if i == 77:
+      break
+    if i == 33:
+      pass
+    print(i)
+
